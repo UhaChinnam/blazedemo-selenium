@@ -1,0 +1,23 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="BlazeDemo Test Suite" verbose="1">
+    <test name="Homepage Tests">
+        <classes>
+            <class name="com.uhachinnam.tests.HomePageTest"/>
+        </classes>
+    </test>
+    <test name="Flight Search Tests">
+        <classes>
+            <class name="com.uhachinnam.tests.FlightSearchTest"/>
+        </classes>
+    </test>
+    <test name="Booking Flow Tests">
+        <classes>
+            <class name="com.uhachinnam.tests.BookingFlowTest"/>
+        </classes>
+    </test>
+    <test name="Navigation Tests">
+        <classes>
+            <class name="com.uhachinnam.tests.NavigationTest"/>
+        </classes>
+    </test>
+</suite>
